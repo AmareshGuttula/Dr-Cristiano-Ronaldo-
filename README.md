@@ -73,6 +73,7 @@ npm start
     └── image/               # Image assets directory
 ```
 
+
 ## Sections
 
 1. **Hero** - High-impact introduction with parallax scrolling
